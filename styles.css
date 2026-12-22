@@ -12,3 +12,6 @@
 .preview-link:focus-visible,.live-demo:focus-visible,.card-foot .more:focus-visible,.sheet .modal-actions .btn:focus-visible{outline:2px solid var(--lime);outline-offset:3px}
 .sheet .hire-action{margin-top:22px}
 .sheet .hire-action .btn{min-height:46px}
+html.modal-open,html.modal-open body{overflow:hidden;overscroll-behavior:none}
+html.modal-open body{position:fixed;width:100%;left:0;right:0;touch-action:none}
+.modal{overscroll-behavior:none;touch-action:pan-y}
